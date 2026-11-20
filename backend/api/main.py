@@ -30,6 +30,8 @@ from api.storage.s3 import S3StorageBackend
 from api.v1.app import v1_app
 
 
+import utils.transport
+import utils.session
 configure_psycopg_asyncio_event_loop_policy()
 
 # configure logging early, before anything else logs
